@@ -72,7 +72,7 @@ export const TEAM: Member[] = [
     initials: "RS",
     li: "https://www.linkedin.com/in/rupesh-srivastava/",
     img: `${BASE_PATH}/images/team/rupesh-srivastava.jpg`,
-    bio: "PhD in Physics, Royal Holloway, University of London. Five years developing the UK quantum-computing ecosystem at Oxford's Department of Physics (the NQIT and QCS national quantum technology hubs, 2016–2021). Chief Quantum Officer, Entangled Positions.",
+    bio: "Global quantum technology expert; Physics PhD and former quantum computing ecosystem lead at Oxford University.",
     signal: "Oxford · UK Quantum Ecosystem · PhD",
   },
 ];
