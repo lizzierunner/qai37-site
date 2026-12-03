@@ -5,6 +5,14 @@ import RouteStory from "@/components/RouteStory";
 import ContextVisualizer from "@/components/ContextVisualizer";
 import HomeChapterRail from "@/components/HomeChapterRail";
 
+// Results vs. targets: only list things that have actually run. Keep "how" out (Ted, Dec 3).
+// Source: qAI37 Seed Pitch Deck (December 2026), non-confidential.
+const RESULTS = [
+  { when: "September 2026", where: "Real hardware", what: "A model's memory held on a quantum processor." },
+  { when: "November 2026", where: "Real hardware", what: "Next-word generation with no GPU in the path." },
+  { when: "November 2026", where: "Simulator", what: "A Qwen-based chat model answering prompts end to end." },
+];
+
 export default function Home() {
   return (
     <div className="p-home">
@@ -14,13 +22,13 @@ export default function Home() {
         <div className="wrap hero-inner">
           <div className="hero-text">
             <span className="eyebrow rise d1">The neutral route to post-silicon AI</span>
-            <h1 className="rise d2">A new software layer for AI infrastructure.</h1>
+            <h1 className="rise d2">AI inference without the GPU or its memory.</h1>
             <p className="lede rise d3">
-              Every time you ask AI a question, it re-reads everything you&apos;ve given it
-              before it answers. The more it knows, the slower and more expensive every
-              answer gets, which is why AI stalls exactly where it becomes most valuable:
-              long, live, complicated work. We&apos;re building the software layer that
-              changes that math.
+              AI is running out of power and memory. Every answer it gives draws on scarce
+              GPUs and memory chips, and more spending only buys more of the same limits.
+              qAI37 is software that runs AI inference on quantum processors, so the
+              model&apos;s memory stays in the processor and nothing about the past is
+              re-sent. We don&apos;t build hardware.
             </p>
           </div>
           <div className="hero-visual" role="img" aria-label="Live visualization of incoming context, persistent state, and an adaptive route">
@@ -59,6 +67,26 @@ export default function Home() {
       <section className="context-viz-section" id="context-model">
         <div className="wrap">
           <ContextVisualizer />
+        </div>
+      </section>
+
+      {/* WHAT HAS RUN (new, Dec 2026) */}
+      <section className="results-section" id="what-has-run">
+        <div className="wrap">
+          <span className="eyebrow reveal">What has run so far</span>
+          <h2 className="reveal s1">It runs today, on today&apos;s machines.</h2>
+          <ul className="results-list reveal s2">
+            {RESULTS.map((r) => (
+              <li key={r.when + r.what}>
+                <span className="results-when">{r.when} · {r.where}</span>
+                <span className="results-what">{r.what}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="results-note reveal s3">
+            Company-reported, early and small in scale. Not yet run: a head-to-head
+            comparison with a GPU system. Our power advantage is a target, not yet measured.
+          </p>
         </div>
       </section>
 

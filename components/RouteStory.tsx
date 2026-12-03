@@ -6,16 +6,16 @@ const MODES = {
   today: {
     label: "Today’s path",
     title: "Every turn carries the whole history",
-    description: "As context grows, the application repeatedly moves more history through the same conventional path before it can answer.",
+    description: "As context grows, the application repeatedly moves more history through GPUs and scarce memory chips, using more power with every answer.",
     steps: ["Prompt arrives", "History is re-read", "Answer returns"],
     metric: "Context grows → work repeats",
   },
   qai37: {
     label: "With qAI37",
-    title: "Working memory stays close to the work",
-    description: "qAI37 preserves the familiar application interface while a software layer keeps working context close to the task.",
-    steps: ["Request arrives", "State is remembered", "Operation is routed"],
-    metric: "Interface stays → execution changes",
+    title: "The model's memory stays in the processor",
+    description: "qAI37 keeps the familiar application interface while a quantum processor runs the inference and holds the model's memory, so nothing about the past is re-sent.",
+    steps: ["Request arrives", "Memory stays in the processor", "Answer returns"],
+    metric: "No GPU in the path",
   },
 } as const;
 

@@ -25,7 +25,7 @@ export const CHAT_ANSWERS: ChatAnswer[] = [
     id: "what-is-qai37",
     keywords: ["qai37", "startup", "product"],
     answer:
-      "qAI37 is building a vendor-agnostic software layer between conventional AI applications and neutral-atom quantum systems — the neutral route to post-silicon AI.",
+      "qAI37 is software that runs AI inference on quantum processors, without the GPU or its memory. We don't build hardware; our vendor-agnostic layer runs on any qualified machine — the neutral route to post-silicon AI.",
     linkLabel: "Read the mission",
     linkUrl: "/mission",
   },
@@ -52,6 +52,14 @@ export const CHAT_ANSWERS: ChatAnswer[] = [
       "The model is hybrid by design: teams keep their existing software interfaces and conventional execution, while eligible work can take an alternate route through neutral-atom systems.",
     linkLabel: "See the execution model",
     linkUrl: "/wiki#execution",
+  },
+  {
+    id: "results",
+    keywords: ["results", "proven", "proof", "demo", "progress", "running", "works"],
+    answer:
+      "So far, a model's memory has been held on a real quantum processor (September 2026), next-word generation has run on real hardware with no GPU in the path (November 2026), and a Qwen-based chat model answers prompts end to end in simulation (November 2026). These are early, company-reported results; a head-to-head comparison with GPUs hasn't run yet.",
+    linkLabel: "See the home page",
+    linkUrl: "/#what-has-run",
   },
   {
     id: "mission",

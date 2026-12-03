@@ -6,7 +6,7 @@ const STATEMENTS = [
   { label: "Another quantum machine.", perspective: "qAI37 is focused on the software layer that helps applications reach different execution paths." },
   { label: "A replacement for the data center.", perspective: "The familiar application environment remains part of the picture." },
   { label: "A bet that one hardware vendor wins.", perspective: "The point of view is about keeping the path beneath the interface open and adaptable." },
-  { label: "A bet against silicon.", perspective: "qAI37 explores another route where it is useful, alongside the systems teams already rely on." },
+  { label: "A hardware company.", perspective: "qAI37 is software only. We don't build machines; our software runs on any qualified quantum processor." },
 ];
 
 export default function PositioningExplorer() {

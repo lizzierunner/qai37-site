@@ -68,7 +68,7 @@ export const TEAM: Member[] = [
   {
     name: "Rupesh Srivastava",
     experience: ["Five years with Oxford's UK quantum technology hubs.", "Physics PhD from Royal Holloway."],
-    role: "Quantum Advisor",
+    role: "Quantum Lead",
     initials: "RS",
     li: "https://www.linkedin.com/in/rupesh-srivastava/",
     img: `${BASE_PATH}/images/team/rupesh-srivastava.jpg`,
