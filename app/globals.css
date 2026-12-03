@@ -839,3 +839,7 @@ header.scrolled .logo-img{filter:drop-shadow(0 0 3px rgba(8,184,230,.32)) drop-s
 .results-what { display: block; margin-top: 8px; font-size: 18px; line-height: 1.4; }
 .results-note { margin-top: 24px; max-width: 680px; font-size: 15px; opacity: .7; }
 .results-section{border-top:1px solid var(--line)}.results-when{font-family:var(--font-mono);color:var(--cyan);opacity:1}.results-note{color:var(--muted);opacity:1}@media(max-width:640px){.results-section{padding:64px 0}}
+
+/* Privacy page */
+.privacy-body{max-width:720px}.privacy-body h2{font-family:var(--font-display);font-size:24px;font-weight:500;margin:40px 0 12px}.privacy-body p{color:var(--muted);line-height:1.7}.privacy-body a{color:var(--cyan)}
+.p-privacy .intro{padding:84px 0 100px}

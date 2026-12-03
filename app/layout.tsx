@@ -1,5 +1,6 @@
 import "./globals.css";
 import type { Metadata } from "next";
+import Script from "next/script";
 import { display, body, mono } from "@/lib/fonts";
 import Lattice from "@/components/Lattice";
 import SiteHeader from "@/components/SiteHeader";
@@ -41,6 +42,15 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable} ${mono.variable}`}>
+      <head>
+        {/* Google tag (set up by Ruben, Dec 2026). Keep exactly one copy on every page. */}
+        <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-5PPVC3HL" strategy="afterInteractive" />
+        <Script id="google-tag" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
+      </head>
       <body>
         <script
           type="application/ld+json"

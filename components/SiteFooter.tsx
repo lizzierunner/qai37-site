@@ -21,6 +21,7 @@ export default function SiteFooter() {
           <Link href="/news">News</Link>
           <Link href="/blog">Blog</Link>
           <Link href="/contact">Contact</Link>
+          <Link href="/privacy">Privacy</Link>
         </nav>
         <div className="foot-latest">
           <h2>Latest</h2>
