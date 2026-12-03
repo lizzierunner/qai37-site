@@ -58,7 +58,7 @@ export const TEAM: Member[] = [
   {
     name: "Ruben Marroquin",
     experience: ["FPGA and embedded systems experience at Intel and Altera.", "Electrical engineering degree from Rice University."],
-    role: "Senior Engineer",
+    role: "Senior Quantum Infrastructure Developer",
     initials: "RM",
     li: "https://www.linkedin.com/in/rsmarroquing/",
     img: `${BASE_PATH}/images/team/ruben-marroquin.jpg`,
