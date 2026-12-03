@@ -10,7 +10,7 @@ import HomeChapterRail from "@/components/HomeChapterRail";
 const RESULTS = [
   { when: "September 2026", where: "Real hardware", what: "A model's memory held on a quantum processor." },
   { when: "November 2026", where: "Real hardware", what: "Next-word generation with no GPU in the path." },
-  { when: "November 2026", where: "Simulator", what: "A Qwen-based chat model answering prompts end to end." },
+  { when: "November 2026", where: "Simulator", what: "A small chat model answering prompts end to end." },
 ];
 
 export default function Home() {
@@ -26,9 +26,8 @@ export default function Home() {
             <p className="lede rise d3">
               AI is running out of power and memory. Every answer it gives draws on scarce
               GPUs and memory chips, and more spending only buys more of the same limits.
-              qAI37 is software that runs AI inference on quantum processors, so the
-              model&apos;s memory stays in the processor and nothing about the past is
-              re-sent. We don&apos;t build hardware.
+              qAI37 is software that runs AI inference on quantum processors, so AI no
+              longer depends on GPUs and memory chips. We don&apos;t build hardware.
             </p>
           </div>
           <div className="hero-visual" role="img" aria-label="Live visualization of incoming context, persistent state, and an adaptive route">

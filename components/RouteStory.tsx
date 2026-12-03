@@ -12,9 +12,9 @@ const MODES = {
   },
   qai37: {
     label: "With qAI37",
-    title: "The model's memory stays in the processor",
-    description: "qAI37 keeps the familiar application interface while a quantum processor runs the inference and holds the model's memory, so nothing about the past is re-sent.",
-    steps: ["Request arrives", "Memory stays in the processor", "Answer returns"],
+    title: "AI without the GPU in the path",
+    description: "qAI37 keeps the familiar application interface while a quantum processor runs the inference, so answers no longer depend on GPUs and memory chips.",
+    steps: ["Request arrives", "Quantum processor runs it", "Answer returns"],
     metric: "No GPU in the path",
   },
 } as const;

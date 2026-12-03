@@ -57,7 +57,7 @@ export const CHAT_ANSWERS: ChatAnswer[] = [
     id: "results",
     keywords: ["results", "proven", "proof", "demo", "progress", "running", "works"],
     answer:
-      "So far, a model's memory has been held on a real quantum processor (September 2026), next-word generation has run on real hardware with no GPU in the path (November 2026), and a Qwen-based chat model answers prompts end to end in simulation (November 2026). These are early, company-reported results; a head-to-head comparison with GPUs hasn't run yet.",
+      "So far, a model's memory has been held on a real quantum processor (September 2026), next-word generation has run on real hardware with no GPU in the path (November 2026), and a small chat model answers prompts end to end in simulation (November 2026). These are early, company-reported results; a head-to-head comparison with GPUs hasn't run yet.",
     linkLabel: "See the home page",
     linkUrl: "/#what-has-run",
   },
